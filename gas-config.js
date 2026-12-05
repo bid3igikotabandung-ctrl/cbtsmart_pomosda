@@ -4,4 +4,4 @@
 //    - Who has access: Anyone
 // 2. Tempel URL Web App (/exec) di bawah ini lalu push ke GitHub:
 //    Contoh: window.CBT_GAS_API_URL = 'https://script.google.com/macros/s/AKfycb.../exec';
-window.CBT_GAS_API_URL = window.CBT_GAS_API_URL || 'https://script.google.com/macros/s/AKfycbx6ZHf5FEEqabytUN7CRIJfk2PFqgU6oTY6F2Ab66etXmfsFCbYem0fkdaaMhQSursU/exec';
+window.CBT_GAS_API_URL = window.CBT_GAS_API_URL || 'https://script.google.com/macros/s/AKfycbypjttsw8WfDei4JCreVqOl4n9-2DJPNql1OYqOOxBfBOcJjgt14Wk3NCULBZDmTva1/exec';
